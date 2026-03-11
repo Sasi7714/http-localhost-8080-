@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+</head>
+<body>
+
+<h1>Hospital Dashboard</h1>
+
+<ul>
+    <li><a href="patient.html">Add Patient</a></li>
+    <li><a href="doctor.html">Add Doctor</a></li>
+</ul>
+
+<br>
+<a href="index.html">Logout</a>
+
+</body>
+</html>

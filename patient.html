@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Patient</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Add Patient</h2>
+
+    <form action="addPatient" method="post">
+        <input type="text" name="name" placeholder="Patient Name" required>
+        <input type="number" name="age" placeholder="Age" required>
+
+        <select name="gender">
+            <option>Male</option>
+            <option>Female</option>
+        </select>
+
+        <input type="text" name="contact" placeholder="Contact Number" required>
+
+        <button type="submit">Save Patient</button>
+    </form>
+
+    <a href="dashboard.html">Back</a>
+</div>
+
+</body>
+</html>
